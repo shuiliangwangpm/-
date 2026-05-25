@@ -1,0 +1,6 @@
+{
+  "name": "远大才华",
+  "description": "远大才华是一款面向职业技能培训领域的综合性教育平台，提供在线课程学习、职业认证、班级研修、直播中心、证书查询及AI智能教学助手服务。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
